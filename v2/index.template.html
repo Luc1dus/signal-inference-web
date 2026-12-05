@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Signal Inference | AI does the work, you make the call | Beroun, Czechia</title>
+<meta name="description" content="Watch an AI agent handle four everyday cases: a slow e-shop checkout, an invoice that doesn’t match, a tender deadline and a customer’s request for a quote. Vendor-neutral AI integration from Beroun, launching soon.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://signal-inference.com/">
+<link rel="alternate" hreflang="en" href="https://signal-inference.com/?lang=en">
+<link rel="alternate" hreflang="cs" href="https://signal-inference.com/?lang=cs">
+<link rel="alternate" hreflang="x-default" href="https://signal-inference.com/">
+<meta name="theme-color" content="#07050E">
+<meta name="color-scheme" content="dark">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Signal Inference">
+<meta property="og:title" content="Signal Inference: hand the routine to AI, keep the decisions">
+<meta property="og:description" content="Watch an AI agent at work: it checks the evidence and asks before it acts. Vendor-neutral AI integration from Beroun, Czechia, launching soon.">
+<meta property="og:url" content="https://signal-inference.com/">
+<meta property="og:image" content="https://signal-inference.com/assets/img/og-image.jpg">
+<meta property="og:locale" content="en_GB">
+<meta property="og:locale:alternate" content="cs_CZ">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<link rel="preload" href="assets/fonts/mona-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/site.css">
+<script src="assets/lang.js"></script>
+<script src="assets/solid.js" defer></script>
+<script src="assets/agent.js" defer></script>
+<script src="assets/page.js" defer></script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Organization",
+ "name": "Signal Inference",
+ "url": "https://signal-inference.com/",
+ "logo": "https://signal-inference.com/assets/img/icon-512.png",
+ "email": "contact@signal-inference.cz",
+ "description": "Vendor-neutral AI integration from Beroun, Czechia, launching soon.",
+ "address": {"@type": "PostalAddress", "addressLocality": "Beroun", "addressCountry": "CZ"}
+}
+</script>
+</head>
+<body>
+<svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"><defs>
+<linearGradient id="si-heat" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#C23B97"/><stop offset=".55" stop-color="#FF9A5A"/><stop offset="1" stop-color="#FFD58F"/></linearGradient>
+<linearGradient id="hzg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#A68BFF"/><stop offset=".5" stop-color="#F25C7F"/><stop offset="1" stop-color="#FF9A5A"/></linearGradient>
+<symbol id="i-inbox" viewBox="0 0 24 24"><path d="M4 13l2.2-7.1A2 2 0 0 1 8.1 4.5h7.8a2 2 0 0 1 1.9 1.4L20 13"/><path d="M4 13v5a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-5h-4.5l-1.5 2.5h-4L8.5 13z"/></symbol>
+<symbol id="i-chat" viewBox="0 0 24 24"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1-4.1A8 8 0 1 1 20 12z"/><path d="M9.8 9.6a2.3 2.3 0 0 1 4.4.9c0 1.5-2.2 1.9-2.2 3.2"/><path d="M12 16.6h.01"/></symbol>
+<symbol id="i-invoice" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/><path d="M9 13h6M9 17h4"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6"/><path d="M15 15l5 5"/><path d="M8 10.5l1.8 1.8 3.2-3.6"/></symbol>
+<symbol id="i-receipt" viewBox="0 0 24 24"><path d="M6 3h12v18l-2-1.4-2 1.4-2-1.4-2 1.4-2-1.4L6 21z"/><path d="M9 8h6M9 12h6M9 16h3"/></symbol>
+<symbol id="i-quote" viewBox="0 0 24 24"><path d="M13 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h4"/><path d="M13 3l5 5v2"/><path d="M8.5 9h4M8.5 13h3"/><path d="M14 21l1-3.5 4.5-4.5a1.6 1.6 0 0 1 2.3 2.3L17.3 19.8z"/></symbol>
+<symbol id="i-people" viewBox="0 0 24 24"><circle cx="9" cy="8.5" r="3"/><path d="M3.5 19a5.5 5.5 0 0 1 11 0"/><circle cx="17" cy="9.5" r="2.4"/><path d="M15.5 14.2a4.5 4.5 0 0 1 5.5 4.3"/></symbol>
+<symbol id="i-sunrise" viewBox="0 0 24 24"><path d="M3 18h18"/><path d="M6.5 18a5.5 5.5 0 0 1 11 0"/><path d="M12 4v3M4.9 8.9l1.6 1.6M19.1 8.9l-1.6 1.6M8 21h8"/></symbol>
+<symbol id="i-pulse" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 8.5h18"/><path d="M6 14.5h3l1.5-3 2.5 5.5 1.5-2.5H18"/></symbol>
+<symbol id="i-mega" viewBox="0 0 24 24"><path d="M4 10v4a1 1 0 0 0 1 1h2l6 4V5L7 9H5a1 1 0 0 0-1 1z"/><path d="M16.5 9a4 4 0 0 1 0 6"/><path d="M19 6.5a7.5 7.5 0 0 1 0 11"/></symbol>
+<symbol id="i-eye" viewBox="0 0 24 24"><path d="M2.5 12S6 5.5 12 5.5 21.5 12 21.5 12 18 18.5 12 18.5 2.5 12 2.5 12z"/><circle cx="12" cy="12" r="3"/></symbol>
+<symbol id="i-bars" viewBox="0 0 24 24"><path d="M4 20h16"/><path d="M7 16v-5M12 16V6M17 16v-8"/></symbol>
+<symbol id="i-bag" viewBox="0 0 24 24"><path d="M5 8h14l-1.2 11.2a2 2 0 0 1-2 1.8H8.2a2 2 0 0 1-2-1.8z"/><path d="M9 10V7a3 3 0 0 1 6 0v3"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5z"/><path d="M4 20.5A2.5 2.5 0 0 1 6.5 18H20v3H6.5"/><path d="M9 7.5h7"/></symbol>
+<symbol id="i-seal" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h5"/><path d="M14 3l5 5v3"/><path d="M8.5 9h4M8.5 13h2.5"/><circle cx="17" cy="17" r="3.5"/><path d="M15.6 17l1 1 1.9-2"/></symbol>
+<symbol id="i-lang" viewBox="0 0 24 24"><path d="M3 5h8M7 3v2M5 5c.5 3 2.5 5.5 5 6.5M9 5c-.5 3-2.5 5.5-5 6.5"/><path d="M12.5 21l4-9 4 9M14 17.8h5"/></symbol>
+<symbol id="i-plane" viewBox="0 0 24 24"><path d="M21 3L10.5 13.5"/><path d="M21 3l-6.5 18-4-7.5L3 9.5z"/></symbol>
+<symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8L12 16.9l-5.2 2.7 1-5.8L3.5 9.7l5.9-.9z"/></symbol>
+<symbol id="i-diff" viewBox="0 0 24 24"><rect x="3" y="5" width="8" height="11" rx="1.5"/><rect x="13" y="8" width="8" height="11" rx="1.5"/><path d="M5.5 9h3M5.5 12h3M15.5 12h3M15.5 15h3"/></symbol>
+<symbol id="i-case" viewBox="0 0 24 24"><rect x="3" y="7.5" width="18" height="12" rx="2"/><path d="M9 7.5V6a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v1.5"/><path d="M3 12.5h18"/></symbol>
+<symbol id="i-pack" viewBox="0 0 24 24"><path d="M7 9a5 5 0 0 1 10 0v10a2 2 0 0 1-2 2H9a2 2 0 0 1-2-2z"/><path d="M10 4.5V3.5h4v1"/><path d="M9.5 14h5v4h-5z"/></symbol>
+<symbol id="i-renew" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/><path d="M15.5 14.5a3.5 3.5 0 1 1-1-2.5"/><path d="M15 10.8v1.6h-1.6"/></symbol>
+<symbol id="i-mail" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></symbol>
+<symbol id="i-doc" viewBox="0 0 24 24"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></symbol>
+<symbol id="i-coin" viewBox="0 0 24 24"><ellipse cx="12" cy="7" rx="7" ry="3"/><path d="M5 7v5c0 1.7 3.1 3 7 3s7-1.3 7-3V7"/><path d="M5 12v5c0 1.7 3.1 3 7 3s7-1.3 7-3v-5"/></symbol>
+<symbol id="i-tag" viewBox="0 0 24 24"><path d="M3 12V4h8l10 10-8 8z"/><circle cx="7.5" cy="7.5" r="1.5"/></symbol>
+<symbol id="i-web" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.6 3.8 5.6 3.8 9s-1.3 6.4-3.8 9c-2.5-2.6-3.8-5.6-3.8-9S9.5 5.6 12 3z"/></symbol>
+<symbol id="i-cal" viewBox="0 0 24 24"><rect x="3.5" y="5" width="17" height="15" rx="2"/><path d="M3.5 9.5h17M8 3v4M16 3v4"/></symbol>
+<symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+<symbol id="i-left" viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></symbol>
+<symbol id="i-right" viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></symbol>
+<symbol id="i-down" viewBox="0 0 24 24"><path d="M6 15l6-6 6 6"/></symbol>
+<symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+<symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+<symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4.5 4.5 0 0 0 6.4 0l3-3a4.5 4.5 0 0 0-6.4-6.4l-1 1"/><path d="M14 10a4.5 4.5 0 0 0-6.4 0l-3 3a4.5 4.5 0 0 0 6.4 6.4l1-1"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10.5" width="14" height="10" rx="2"/><path d="M8 10.5V8a4 4 0 0 1 8 0v2.5"/></symbol>
+<symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12" height="12" rx="2"/><path d="M16 8V6a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8a2 2 0 0 0 2 2h2"/></symbol>
+<symbol id="i-arrow" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+<symbol id="i-swap" viewBox="0 0 24 24"><path d="M4 8h13l-3.5-3.5M20 16H7l3.5 3.5"/></symbol>
+<symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="3.5"/><path d="M5 20a7 7 0 0 1 14 0"/></symbol>
+<symbol id="i-shop" viewBox="0 0 24 24"><path d="M4 9.5L5.5 4h13L20 9.5"/><path d="M4 9.5c0 1.4 1.1 2.5 2.7 2.5s2.6-1.1 2.6-2.5c0 1.4 1.1 2.5 2.7 2.5s2.7-1.1 2.7-2.5c0 1.4 1 2.5 2.6 2.5S20 10.9 20 9.5"/><path d="M5.5 12v8h13v-8M10 20v-4.5h4V20"/></symbol>
+<symbol id="i-factory" viewBox="0 0 24 24"><path d="M3 20V10l5 3V10l5 3V10l5 3V5h3v15z"/><path d="M7 17h2M12 17h2M17 17h1"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l7.5 3v5.5c0 4.6-3.1 8.2-7.5 9.5-4.4-1.3-7.5-4.9-7.5-9.5V6z"/><path d="M8.8 12.2l2.2 2.2 4.3-4.6"/></symbol>
+<symbol id="i-verify" viewBox="0 0 24 24"><path d="M9 12l2 2 4-4"/><path d="M12 3l2.4 1.8 3-.2.9 2.9 2.4 1.8-1 2.8 1 2.8-2.4 1.8-.9 2.9-3-.2L12 21l-2.4-1.8-3 .2-.9-2.9-2.4-1.8 1-2.8-1-2.8 2.4-1.8.9-2.9 3 .2z"/></symbol>
+<symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 3L5 13.5h6L10 21l8-10.5h-6z"/></symbol>
+<symbol id="i-flask" viewBox="0 0 24 24"><path d="M9.5 3h5M10.5 3v5.5L5 18.5A1.7 1.7 0 0 0 6.5 21h11a1.7 1.7 0 0 0 1.5-2.5L13.5 8.5V3"/><path d="M7.5 15h9"/></symbol>
+<symbol id="i-key" viewBox="0 0 24 24"><circle cx="8" cy="15" r="4"/><path d="M11 12l8.5-8.5M16 7l2.5 2.5M14 9l2 2"/></symbol>
+<symbol id="i-ban" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><path d="M6 6l12 12"/></symbol>
+<symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v5.5M12 7.6h.01"/></symbol>
+<symbol id="i-db" viewBox="0 0 24 24"><ellipse cx="12" cy="6" rx="7" ry="2.8"/><path d="M5 6v12c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8V6"/><path d="M5 12c0 1.5 3.1 2.8 7 2.8s7-1.3 7-2.8"/></symbol>
+<symbol id="i-cart" viewBox="0 0 24 24"><path d="M3 4h2.5l2.2 11h10.6l2-8H6.6"/><circle cx="9.5" cy="19.5" r="1.4"/><circle cx="17" cy="19.5" r="1.4"/></symbol>
+<symbol id="i-phone" viewBox="0 0 24 24"><rect x="6.5" y="2.5" width="11" height="19" rx="2.5"/><path d="M10.5 18.5h3"/></symbol>
+<symbol id="i-folder" viewBox="0 0 24 24"><path d="M3 7a2 2 0 0 1 2-2h4.5l2 2.5H19a2 2 0 0 1 2 2V18a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/></symbol>
+<symbol id="i-camera" viewBox="0 0 24 24"><path d="M4 8h3l1.5-2.5h7L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z"/><circle cx="12" cy="13" r="3.5"/></symbol>
+<symbol id="i-list" viewBox="0 0 24 24"><path d="M10 6h10M10 12h10M10 18h10"/><path d="M4 6l1.2 1.2L7.5 5M4 12l1.2 1.2L7.5 11M4.5 18h2"/></symbol>
+<symbol id="i-truck" viewBox="0 0 24 24"><path d="M3 6h11v10H3zM14 9h4l3 3.5V16h-7z"/><circle cx="7" cy="17.5" r="1.8"/><circle cx="17" cy="17.5" r="1.8"/></symbol>
+<symbol id="i-umbrella" viewBox="0 0 24 24"><path d="M3 12a9 9 0 0 1 18 0z"/><path d="M12 12v6.5a2 2 0 0 1-4 0"/><path d="M12 3v.5"/></symbol>
+<symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.5v13l10.5-6.5z"/></symbol>
+<symbol id="i-pause" viewBox="0 0 24 24"><path d="M8.5 5.5v13M15.5 5.5v13"/></symbol>
+<symbol id="i-replay" viewBox="0 0 24 24"><path d="M4.5 12a7.5 7.5 0 1 0 2.2-5.3"/><path d="M4.5 4.5v4h4"/></symbol>
+<symbol id="i-code" viewBox="0 0 24 24"><path d="M8 7.5L3.5 12 8 16.5M16 7.5l4.5 4.5-4.5 4.5M13.5 5l-3 14"/></symbol>
+<symbol id="i-spark" viewBox="0 0 24 24"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5L18 18M18 6l-2.5 2.5M8.5 15.5L6 18"/></symbol>
+</defs></svg>
+<a class="skip" href="#main"><span data-lang="en">Skip to content</span><span data-lang="cs" lang="cs">Přeskočit na obsah</span></a>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#top" aria-label="Signal Inference">
+      <svg class="mark" viewBox="-19.26 -9.51 223.53 223.53" aria-hidden="true"><path d="M110 50 H60 Q30 50 30 78 Q30 106 60 106 H92 Q122 106 122 134 Q122 162 92 162 H40" fill="none" stroke="url(#si-heat)" stroke-width="13"/><circle cx="120" cy="50" r="10" fill="none" stroke="url(#si-heat)" stroke-width="7"/><circle cx="30" cy="162" r="10" fill="none" stroke="url(#si-heat)" stroke-width="7"/><path d="M162 66 V162" stroke="#F7F1EA" stroke-width="13" stroke-linecap="round"/><circle cx="162" cy="40" r="11" fill="#F7F1EA"/></svg>
+      <span class="wm"><b>Signal</b> <span>Inference</span></span>
+    </a>
+    <nav class="nav" aria-label="Main">
+      <ul>
+        <li><a href="#top"><span data-lang="en">Examples</span><span data-lang="cs" lang="cs">Ukázky</span></a></li>
+        <li><a href="#services"><span data-lang="en">What we do</span><span data-lang="cs" lang="cs">Co děláme</span></a></li>
+        <li><a href="#launch"><span data-lang="en">Launch email</span><span data-lang="cs" lang="cs">Upozornění</span></a></li>
+      </ul>
+    </nav>
+    <div class="lang" role="group" aria-label="Language / Jazyk">
+      <a href="?lang=en" hreflang="en" lang="en" data-set-lang="en" aria-label="English">EN</a>
+      <a href="?lang=cs" hreflang="cs" lang="cs" data-set-lang="cs" aria-label="Čeština">CZ</a>
+    </div>
+  </div>
+</header>
+
+<main id="main" tabindex="-1">
+  <section class="hx" id="top" aria-labelledby="hero-h">
+    <div class="wrap hx-head">
+      <p class="eyebrow"><span data-lang="en">Launching soon · Beroun, Czechia</span><span data-lang="cs" lang="cs">Spouštíme brzy · Beroun</span></p>
+      <h1 id="hero-h"><span data-lang="en"><span class="l1">AI does the work.</span> <span class="l2">You make the call.</span></span><span data-lang="cs" lang="cs"><span class="l1">Práci udělá AI.</span> <span class="l2">Rozhodnutí je na vás.</span></span></h1>
+      <p class="sub"><span data-lang="en">Pick an example and watch an AI agent handle it: it checks the evidence, says what it verified and asks before it changes anything.</span><span data-lang="cs" lang="cs">Vyberte ukázku a&nbsp;sledujte, jak ji AI agent zvládne: projde důkazy, řekne, co ověřil, a&nbsp;než cokoli změní, zeptá se.</span></p>
+    </div>
+    <div class="wrap">
+      <div class="hx-runs" id="hx-runs" role="group" aria-label="Examples / Ukázky"></div>
+    </div>
+    <div class="wrap hx-top" id="hx-top">
+      <div class="hx-clock" id="hx-clock">
+        <p class="hx-who" id="hx-who"><span data-lang="en">Cyklo-Rám, online bike shop, 60 people</span><span data-lang="cs" lang="cs">Cyklo-Rám, e-shop s&nbsp;koly, 60 lidí</span></p>
+        <p class="hx-c" aria-hidden="true"><span class="hx-day">Fri</span><span class="hx-time">16:37:52</span><span class="hx-lapse"><span data-lang="en">time-lapse</span><span data-lang="cs" lang="cs">zrychleno</span></span></p>
+      </div>
+      <div class="hx-ctl">
+        <div class="hx-mode" role="group" aria-label="With or without the agent / S agentem nebo bez">
+          <button type="button" id="hx-m-w" aria-pressed="true"><i aria-hidden="true"></i><span data-lang="en">With the agent</span><span data-lang="cs" lang="cs">S&nbsp;agentem</span></button>
+          <button type="button" id="hx-m-o" aria-pressed="false"><i aria-hidden="true"></i><span data-lang="en">Without</span><span data-lang="cs" lang="cs">Bez agenta</span></button>
+        </div>
+        <button class="ib" id="hx-pause" type="button" aria-label="Pause"><svg class="ico" aria-hidden="true"><use href="#i-pause"/></svg><span class="sr-only">Pause</span></button>
+        <button class="btn btn-g btn-s hx-full" id="hx-full" type="button" hidden><svg class="ico" aria-hidden="true"><use href="#i-play"/></svg><span data-lang="en">Play the full run</span><span data-lang="cs" lang="cs">Přehrát celý běh</span></button>
+      </div>
+    </div>
+    <div class="hx-scene" id="hx-scene">
+      <canvas class="hx-cv" id="hx-cv" aria-hidden="true"></canvas>
+      <div class="hx-chips" id="hx-chips"></div>
+      <div class="hx-stage" id="hx-stage" aria-hidden="true"></div>
+    </div>
+    <div class="wrap hx-below">
+      <p class="hx-now" id="hx-now" aria-hidden="true"><b class="hx-tag"></b><span class="hx-txt"></span></p>
+      <div class="hx-band" id="hx-band">
+        <div class="hx-kpis" id="hx-kpis">
+            <div class="hk hk-bars"><p class="hk-k"><span data-lang="en">Lost while checkout is slow</span><span data-lang="cs" lang="cs">Ztráta, než se pokladna opraví</span></p><div class="hk-r w"><span class="hk-l"><span data-lang="en">with the agent</span><span data-lang="cs" lang="cs">s&nbsp;agentem</span></span><b class="hk-v"><span data-lang="en">CZK 5,700</span><span data-lang="cs" lang="cs">5 700 Kč</span></b></div><div class="hk-r o"><span class="hk-l"><span data-lang="en">without</span><span data-lang="cs" lang="cs">bez agenta</span></span><b class="hk-v"><span data-lang="en">CZK 664,000</span><span data-lang="cs" lang="cs">664 000 Kč</span></b></div></div>
+            <div class="hk"><p class="hk-k"><span data-lang="en">Cause verified</span><span data-lang="cs" lang="cs">Příčina ověřena</span></p><div class="hk-r w"><span class="hk-l"><span data-lang="en">with the agent</span><span data-lang="cs" lang="cs">s&nbsp;agentem</span></span><b class="hk-v">1 min 36 s</b></div><div class="hk-r o"><span class="hk-l"><span data-lang="en">without</span><span data-lang="cs" lang="cs">bez agenta</span></span><b class="hk-v"><span data-lang="en">Mon 09:00</span><span data-lang="cs" lang="cs">Po 9:00</span></b></div></div>
+            <div class="hk"><p class="hk-k"><span data-lang="en">Your time</span><span data-lang="cs" lang="cs">Váš čas</span></p><div class="hk-r w"><span class="hk-l"><span data-lang="en">with the agent</span><span data-lang="cs" lang="cs">s&nbsp;agentem</span></span><b class="hk-v"><span data-lang="en">1 tap</span><span data-lang="cs" lang="cs">1 klepnutí</span></b></div><div class="hk-r o"><span class="hk-l"><span data-lang="en">without</span><span data-lang="cs" lang="cs">bez agenta</span></span><b class="hk-v">≈ 3 h</b></div></div>
+          </div>
+        <p class="hx-kfoot"><span class="hx-note" id="hx-note"></span></p>
+      </div>
+      <details class="hx-logw" id="hx-logw">
+        <summary class="hx-logh"><span class="hx-logk"><i class="hx-dot" aria-hidden="true"></i><span id="hx-log-h"><span data-lang="en">Full agent log</span><span data-lang="cs" lang="cs">Celý záznam agenta</span></span></span><span class="hx-st" id="hx-st"></span><svg class="ico" aria-hidden="true"><use href="#i-down"/></svg></summary>
+        <ol class="hx-log" id="hx-log">
+            <li class="hx-ln t-ev"><time>16:38</time><b class="hx-tag"><span data-lang="en">EVENT</span><span data-lang="cs" lang="cs">UDÁLOST</span></b><span class="hx-txt"><span data-lang="en">Test customer: checkout took 9.8 s instead of the usual 1.9 s. The agent wakes up.</span><span data-lang="cs" lang="cs">Testovací zákazník: pokladna trvala 9,8 s místo obvyklých 1,9 s. Agent se probouzí.</span></span></li>
+            <li class="hx-ln t-tool"><time>16:38</time><b class="hx-tag"><span data-lang="en">TOOL</span><span data-lang="cs" lang="cs">NÁSTROJ</span></b><span class="hx-txt"><span data-lang="en">Replays the purchase: the payment step takes 8.7 s, and 2 of 6 times the payment form doesn’t load.</span><span data-lang="cs" lang="cs">Zopakuje nákup: platební krok trvá 8,7 s&nbsp;a&nbsp;ve 2 případech ze 6 se platební formulář nenačte.</span></span></li>
+            <li class="hx-ln t-tool"><time>16:38</time><b class="hx-tag"><span data-lang="en">TOOL</span><span data-lang="cs" lang="cs">NÁSTROJ</span></b><span class="hx-txt"><span data-lang="en">Change log: the payment widget was updated to 4.2 at 16:31; CDN cache rules changed at 16:20.</span><span data-lang="cs" lang="cs">Záznam změn: v 16:31 aktualizace platebního widgetu na 4.2, v 16:20 změna pravidel cache v CDN.</span></span></li>
+            <li class="hx-ln t-sus"><time>16:38</time><b class="hx-tag"><span data-lang="en">SUSPECTED</span><span data-lang="cs" lang="cs">PODEZŘENÍ</span></b><span class="hx-txt"><span data-lang="en">Payment widget 4.2, live since 16:31, seven minutes before the alarm.</span><span data-lang="cs" lang="cs">Platební widget 4.2, nasazený v 16:31, sedm minut před alarmem.</span></span></li>
+            <li class="hx-ln t-sus"><time>16:38</time><b class="hx-tag"><span data-lang="en">SUSPECTED</span><span data-lang="cs" lang="cs">PODEZŘENÍ</span></b><span class="hx-txt"><span data-lang="en">CDN cache rules, changed at 16:20.</span><span data-lang="cs" lang="cs">Pravidla cache v CDN, změněná v 16:20.</span></span></li>
+            <li class="hx-ln t-tool"><time>16:38</time><b class="hx-tag"><span data-lang="en">TOOL</span><span data-lang="cs" lang="cs">NÁSTROJ</span></b><span class="hx-txt"><span data-lang="en">Network trace of the test purchases: 8.4 of the 8.7 s is spent waiting for the payment widget’s server. Pages from the CDN load in 0.3 s.</span><span data-lang="cs" lang="cs">Síťový záznam testovacích nákupů: 8,4 z&nbsp;8,7 s&nbsp;se čeká na server platebního widgetu. Stránky z&nbsp;CDN se načtou za 0,3 s.</span></span></li>
+            <li class="hx-ln t-ver"><time>16:39</time><b class="hx-tag"><span data-lang="en">VERIFIED</span><span data-lang="cs" lang="cs">OVĚŘENO</span></b><span class="hx-txt"><span data-lang="en">Cause: payment widget 4.2. CDN ruled out.</span><span data-lang="cs" lang="cs">Příčina: platební widget 4.2. CDN vyloučeno.</span></span></li>
+            <li class="hx-ln t-draft"><time>16:40</time><b class="hx-tag"><span data-lang="en">PREPARED</span><span data-lang="cs" lang="cs">PŘIPRAVENO</span></b><span class="hx-txt"><span data-lang="en">Prepares a rollback to 4.1 and a note for the developer with the evidence. Nothing has changed yet.</span><span data-lang="cs" lang="cs">Připraví návrat na 4.1 a poznámku pro vývojáře s důkazy. Zatím se nic nezměnilo.</span></span></li>
+            <li class="hx-ln t-wait"><time>16:40</time><b class="hx-tag"><span data-lang="en">WAITING</span><span data-lang="cs" lang="cs">ČEKÁ</span></b><span class="hx-txt"><span data-lang="en">Asks Petra, who runs the e-shop, to approve the rollback.</span><span data-lang="cs" lang="cs">Žádá Petru, která vede e-shop, o schválení návratu.</span></span></li>
+            <li class="hx-ln t-ok"><time>16:51</time><b class="hx-tag"><span data-lang="en">APPROVED</span><span data-lang="cs" lang="cs">SCHVÁLENO</span></b><span class="hx-txt"><span data-lang="en">Petra approved on her phone at 16:51.</span><span data-lang="cs" lang="cs">Petra schválila v telefonu v 16:51.</span></span></li>
+            <li class="hx-ln t-tool"><time>16:51</time><b class="hx-tag"><span data-lang="en">TOOL</span><span data-lang="cs" lang="cs">NÁSTROJ</span></b><span class="hx-txt"><span data-lang="en">Switches the widget back to 4.1 with a key that can change only this one setting.</span><span data-lang="cs" lang="cs">Vrátí widget na 4.1 klíčem, který smí měnit jen toto jedno nastavení.</span></span></li>
+            <li class="hx-ln t-ver"><time>16:53</time><b class="hx-tag"><span data-lang="en">VERIFIED</span><span data-lang="cs" lang="cs">OVĚŘENO</span></b><span class="hx-txt"><span data-lang="en">Checkout is back to 1.9 s in 3 test runs, and orders are coming through again.</span><span data-lang="cs" lang="cs">Pokladna je ve 3 testech zpět na 1,9 s&nbsp;a&nbsp;objednávky zase přibývají.</span></span></li>
+            <li class="hx-ln t-done"><time>16:54</time><b class="hx-tag"><span data-lang="en">DONE</span><span data-lang="cs" lang="cs">HOTOVO</span></b><span class="hx-txt"><span data-lang="en">Incident note and a ticket for the developer: cause, evidence and what to fix in 4.2.</span><span data-lang="cs" lang="cs">Záznam o incidentu a úkol pro vývojáře: příčina, důkazy a co opravit ve verzi 4.2.</span></span></li>
+        </ol>
+      </details>
+      <p class="sr-only" id="hx-sr" aria-live="polite"></p>
+      <noscript><p class="noscript">The live run needs JavaScript; the full log above shows what the agent did. / Živý běh potřebuje JavaScript; celý záznam výše ukazuje, co agent udělal.</p></noscript>
+    </div>
+  </section>
+
+  <section class="sec svc" id="services" aria-labelledby="svc-h">
+    <div class="wrap">
+      <div class="svc-head">
+        <p class="kicker"><span data-lang="en">What we do</span><span data-lang="cs" lang="cs">Co děláme</span></p>
+        <h2 id="svc-h"><span data-lang="en">From routine work to a working AI workflow</span><span data-lang="cs" lang="cs">Od rutinní práce k&nbsp;fungujícímu AI workflow</span></h2>
+        <p class="lead"><span data-lang="en">Vendor-neutral AI integration from Beroun. We look for where AI saves you time, connect a suitable model to the tools you already use and show your team how to run it.</span><span data-lang="cs" lang="cs">Nezávislá integrace AI z&nbsp;Berouna. Hledáme, kde vám AI ušetří čas, propojíme vhodný model s&nbsp;nástroji, které už používáte, a&nbsp;ukážeme vašemu týmu, jak to provozovat.</span></p>
+      </div>
+      <ul class="svc-l">
+        <li><svg class="ico" aria-hidden="true"><use href="#i-list"/></svg><h3><span data-lang="en">Workflow design</span><span data-lang="cs" lang="cs">Návrh workflow</span></h3><p><span data-lang="en">We map the work, find the steps AI can take over and mark where a person decides.</span><span data-lang="cs" lang="cs">Zmapujeme práci, najdeme kroky, které převezme AI, a&nbsp;určíme, kde rozhoduje člověk.</span></p></li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-swap"/></svg><h3><span data-lang="en">Models via API</span><span data-lang="cs" lang="cs">Modely přes API</span></h3><p><span data-lang="en">Frontier or low-cost models, connected through the provider’s API. We compare quality, price and where data is processed, and set it up so the model can be changed later.</span><span data-lang="cs" lang="cs">Špičkové i&nbsp;úsporné modely napojené přes API poskytovatele. Porovnáme kvalitu, cenu i&nbsp;to, kde se data zpracovávají, a&nbsp;nastavíme to tak, aby šel model později vyměnit.</span></p></li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-bolt"/></svg><h3><span data-lang="en">Automation and agents</span><span data-lang="cs" lang="cs">Automatizace a&nbsp;agenti</span></h3><p><span data-lang="en">Automations and agents that start when something happens, get only the access they need and ask a person before anything is sent, paid or changed.</span><span data-lang="cs" lang="cs">Automatizace a&nbsp;agenti, kteří se spustí, když se něco stane, mají jen nutné přístupy a&nbsp;než se cokoli odešle, zaplatí nebo změní, zeptají se člověka.</span></p></li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-code"/></svg><h3><span data-lang="en">Software built with AI</span><span data-lang="cs" lang="cs">Software postavený s&nbsp;AI</span></h3><p><span data-lang="en">Often the best solution needs no AI while it runs. We use AI agents to help write and test a plain script or integration that then runs in your existing accounts, with no model to pay for.</span><span data-lang="cs" lang="cs">Často nejlepší řešení za běhu žádnou AI nepotřebuje. S&nbsp;pomocí AI agentů napíšeme a&nbsp;otestujeme jednoduchý skript nebo propojení, které pak běží ve vašich stávajících účtech a&nbsp;nepotřebuje žádný placený model.</span></p></li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-people"/></svg><h3><span data-lang="en">Training for your team</span><span data-lang="cs" lang="cs">Školení týmu</span></h3><p><span data-lang="en">Hands-on sessions so your people know what AI does well, where it goes wrong and how to check it.</span><span data-lang="cs" lang="cs">Praktická setkání, aby váš tým věděl, co AI umí, kde chybuje a&nbsp;jak ji kontrolovat.</span></p></li>
+      </ul>
+      <ul class="svc-p">
+        <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span data-lang="en">Your accounts, your data: we don’t host it</span><span data-lang="cs" lang="cs">Vaše účty, vaše data: u&nbsp;sebe je neukládáme</span></li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span data-lang="en">No hardware to buy</span><span data-lang="cs" lang="cs">Žádný hardware k&nbsp;nákupu</span></li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span data-lang="en">Nothing installed on your premises</span><span data-lang="cs" lang="cs">Nic neinstalujeme u&nbsp;vás na místě</span></li>
+        <li><svg class="ico" aria-hidden="true"><use href="#i-check"/></svg><span data-lang="en">No commissions from vendors</span><span data-lang="cs" lang="cs">Žádné provize od dodavatelů</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="launch" id="launch" aria-labelledby="launch-h">
+    <div class="wrap launch-in">
+      <div>
+        <p class="kicker"><span data-lang="en">Launching soon</span><span data-lang="cs" lang="cs">Spouštíme brzy</span></p>
+        <h2 id="launch-h"><span data-lang="en">Get one email when we open.</span><span data-lang="cs" lang="cs">Pošleme vám jeden e-mail, až otevřeme.</span></h2>
+        <p class="lead"><span data-lang="en">We’re finishing the paperwork in Beroun. Leave your address and we’ll write once, when we open for projects.</span><span data-lang="cs" lang="cs">Dokončujeme formality v&nbsp;Berouně. Nechte nám adresu a&nbsp;ozveme se jednou, až otevřeme pro první projekty.</span></p>
+      </div>
+      <div class="launch-card">
+        <a class="btn btn-p" id="launch-mail" href="mailto:contact@signal-inference.cz?subject=Notify%20me"><span data-lang="en">Get one email when we launch</span><span data-lang="cs" lang="cs">Pošlete mi jeden e-mail při spuštění</span><svg class="ico"><use href="#i-arrow"/></svg></a>
+        <p class="addr"><span data-lang="en">Or write to</span><span data-lang="cs" lang="cs">Nebo napište na</span> <code id="addr">contact@signal-inference.cz</code> <button class="btn btn-g btn-s" id="addr-copy" type="button"><svg class="ico"><use href="#i-copy"/></svg><span data-lang="en">Copy</span><span data-lang="cs" lang="cs">Kopírovat</span></button></p>
+        <p class="small"><span data-lang="en">We’ll use your address only to send that one launch email, then delete it unless you reply. No cookies, no tracking. Operator: __OPERATOR__, Beroun, contact@signal-inference.cz. <a href="#privacy">Privacy</a></span><span data-lang="cs" lang="cs">Vaši adresu použijeme jen pro jediný e-mail o&nbsp;spuštění a&nbsp;poté ji smažeme, pokud neodpovíte. Bez cookies a&nbsp;sledování. Provozovatel: __OPERATOR__, Beroun, contact@signal-inference.cz. <a href="#privacy">Ochrana osobních údajů</a></span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="privacy" id="privacy" aria-labelledby="privacy-h">
+    <div class="wrap">
+      <h2 id="privacy-h"><span data-lang="en">Privacy</span><span data-lang="cs" lang="cs">Ochrana osobních údajů</span></h2>
+      <p><span data-lang="en"><strong>Controller:</strong> __OPERATOR__, Beroun, Czechia, contact@signal-inference.cz.</span><span data-lang="cs" lang="cs"><strong>Správce:</strong> __OPERATOR__, Beroun, contact@signal-inference.cz.</span></p>
+      <p><span data-lang="en"><strong>What we process and why:</strong> only what you send by email (your address and message), to send you one launch email and to answer you if you reply (legitimate interest, GDPR Art.&nbsp;6(1)(f); pre-contract steps, Art.&nbsp;6(1)(b), if you ask about a project). We delete your address after the launch email unless you reply.</span><span data-lang="cs" lang="cs"><strong>Co a&nbsp;proč zpracováváme:</strong> jen to, co nám pošlete e-mailem (adresu a&nbsp;zprávu), abychom vám poslali jeden e-mail o&nbsp;spuštění a&nbsp;odpověděli, pokud odpovíte (oprávněný zájem, čl.&nbsp;6 odst.&nbsp;1 písm.&nbsp;f GDPR; jednání o&nbsp;smlouvě, písm.&nbsp;b, pokud se ptáte na projekt). Po odeslání e-mailu o&nbsp;spuštění adresu smažeme, pokud neodpovíte.</span></p>
+      <p><span data-lang="en"><strong>The examples on this page</strong> run entirely in your browser. To show their amounts in your currency, the page asks our host, Cloudflare, which country the visit comes from, and keeps only that two-letter country code in your browser’s session storage until you close the tab. Nothing else is sent or stored.</span><span data-lang="cs" lang="cs"><strong>Ukázky na této stránce</strong> běží celé ve vašem prohlížeči. Aby ukázaly částky ve vaší měně, stránka se zeptá našeho hostingu Cloudflare, ze které země návštěva přichází, a&nbsp;dvoupísmenný kód země si ponechá v&nbsp;úložišti relace prohlížeče, dokud panel nezavřete. Nic dalšího se neposílá ani neukládá.</span></p>
+      <p><span data-lang="en"><strong>Processors:</strong> Cloudflare (website hosting and email forwarding) and our email provider. This website uses no cookies, no analytics and no tracking and stores nothing on your device apart from that country code. Cloudflare may keep standard technical logs (such as IP addresses) for security.</span><span data-lang="cs" lang="cs"><strong>Zpracovatelé:</strong> Cloudflare (hosting webu a&nbsp;přeposílání e-mailů) a&nbsp;náš poskytovatel e-mailu. Tento web nepoužívá cookies, analytiku ani sledování a&nbsp;do vašeho zařízení kromě kódu země nic neukládá. Cloudflare může z&nbsp;bezpečnostních důvodů uchovávat běžné technické záznamy (např. IP adresy).</span></p>
+      <p><span data-lang="en"><strong>Your rights:</strong> access, rectification, erasure, restriction, objection and portability; write to contact@signal-inference.cz. You can also complain to the Czech data protection authority, ÚOOÚ (uoou.gov.cz).</span><span data-lang="cs" lang="cs"><strong>Vaše práva:</strong> přístup, oprava, výmaz, omezení zpracování, námitka a&nbsp;přenositelnost; napište na contact@signal-inference.cz. Stížnost můžete podat také u&nbsp;Úřadu pro ochranu osobních údajů (uoou.gov.cz).</span></p>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <a class="brand" href="#top" aria-label="Signal Inference">
+      <svg class="mark" viewBox="-19.26 -9.51 223.53 223.53" aria-hidden="true"><path d="M110 50 H60 Q30 50 30 78 Q30 106 60 106 H92 Q122 106 122 134 Q122 162 92 162 H40" fill="none" stroke="url(#si-heat)" stroke-width="13"/><circle cx="120" cy="50" r="10" fill="none" stroke="url(#si-heat)" stroke-width="7"/><circle cx="30" cy="162" r="10" fill="none" stroke="url(#si-heat)" stroke-width="7"/><path d="M162 66 V162" stroke="#F7F1EA" stroke-width="13" stroke-linecap="round"/><circle cx="162" cy="40" r="11" fill="#F7F1EA"/></svg>
+      <span class="wm"><b>Signal</b> <span>Inference</span></span>
+    </a>
+    <div>
+      <p>Signal Inference · Beroun, Czechia</p>
+      <p><span data-lang="en">Operator: __OPERATOR__</span><span data-lang="cs" lang="cs">Provozovatel: __OPERATOR__</span></p>
+      <p><a href="#privacy"><span data-lang="en">Privacy: no cookies, no tracking</span><span data-lang="cs" lang="cs">Ochrana osobních údajů: bez cookies a&nbsp;bez sledování</span></a></p>
+    </div>
+  </div>
+</footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

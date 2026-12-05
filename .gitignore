@@ -1,0 +1,20 @@
+# kept local only
+*.bak*
+*.bak-*
+deploy.sh
+build/
+live-raw-*/
+preview/
+preview-v2/
+shots/
+shots-v2/
+shots-v3/
+v2-snapshot-*/
+v3-snapshot-*/
+v4-snapshot-*/
+site.js.live-orig
+feedback/video-ref/
+feedback/*.png
+.env
+*.token
+out/
